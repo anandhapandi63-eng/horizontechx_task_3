@@ -1,0 +1,51 @@
+Welcome to HorizonTech.
+
+For general inquiries, contact us at info@horizontech.com.
+
+Our HR department can be reached at hr@horizontech.com or careers@horizontech.com.
+
+For internship-related questions, email internships@horizontech.com.
+
+Technical support:
+support@techhelp.net
+helpdesk@techhelp.net
+
+Sales Team:
+sales@company.com
+marketing@company.com
+business.development@company.com
+
+Management Contacts:
+ceo@enterprise.org
+manager.operations@enterprise.org
+
+Regional Offices:
+chennai.office@india.co.in
+madurai.branch@india.co.in
+trichy.support@india.co.in
+
+Education Partners:
+admin@college.edu
+placements@college.edu
+principal.office@college.edu
+
+Customer Contacts:
+customer.service@gmail.com
+feedback.team@gmail.com
+complaints@yahoo.com
+queries123@outlook.com
+
+Project Coordinators:
+project.lead@projects.net
+python.intern@projects.net
+data.analytics@projects.net
+
+Additional Contacts:
+test1@example.com
+test2@example.com
+test3@example.com
+test4@example.com
+test5@example.com
+
+Please reach out to the appropriate department for assistance.
+Thank you.
